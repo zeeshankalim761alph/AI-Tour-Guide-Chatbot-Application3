@@ -1,0 +1,5 @@
+{
+  "name": "AI Tour Guide",
+  "description": "An intelligent travel consultant that generates personalized itineraries, cultural insights, and travel tips using Gemini AI.",
+  "requestFramePermissions": []
+}
